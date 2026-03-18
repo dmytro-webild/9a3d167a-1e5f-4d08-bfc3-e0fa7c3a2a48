@@ -111,7 +111,7 @@ export default function LandingPage() {
             { value: "50+", title: "Countries Served" },
             { value: "15 GW", title: "Total Energy Generated" }
           ]}
-          metricsAnimation="scale-rotate"
+          metricsAnimation="slide-up"
           useInvertedBackground={false}
         />
       </div>
